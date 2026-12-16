@@ -9,7 +9,7 @@ status: growing
 lang: ko
 featured: false
 created: 2026-11-05
-updated: 2026-11-20
+updated: 2026-12-16
 ---
 
 ## 목차
@@ -57,7 +57,9 @@ checksum offload와 TSO는 체크섬 계산이나 큰 TCP 데이터의 분할 �
 
 ## 5. 대역폭과 연결의 의미
 
-10Gbps에서 b는 bit이고, 파일 전송에 흔한 GB/s의 B는 byte이다. 8bit가 1byte이므로 단순 환산한 이론 상한과 실제 애플리케이션 데이터 전송률을 구분한다. 프레임·IP·TCP 등의 헤더, 재전송, 수신 측 처리, 저장장치 쓰기와 암호화 비용 등이 실제 결과에 영향을 준다. full duplex는 양방향 동시 송수신을 뜻하며 한 방향 파일 전송이 두 배가 된다는 뜻이 아니다.
+10Gbps에서 b는 bit이고, 파일 전송에 흔한 GB/s의 B는 byte이다. 8bit가 1byte이므로 단순 환산한 이론 상한과 실제 애플리케이션 데이터 전송률을 구분한다. 프레임·IP·TCP 등의 헤더, 재전송, 수신 측 처리, 저장장치 쓰기와 암호화 비용 등이 실제 결과에 영향을 준다. full duplex는 양방향 동시 송수신을 뜻하며 한 방향 파일 전송이 두 배가 된다는 뜻이 아니다. 단위 환산과 전송 시간 계산은 [[Bandwidth]]와 [[Data Units]], 실제 처리량이 링크 속도보다 낮아지는 요인은 [[Throughput]]과 [[1 Gbps 회선에서 실제 처리량이 낮은 이유]]에서 다룬다.
+
+NIC 포트 뒤의 전송 매체도 링크 속도와 거리를 정한다. RJ45 구리 포트는 4쌍의 [[Twisted Pair|꼬임쌍선]]에 [[Differential Signaling|차동 신호]]를 실어 보내며 보통 100 m까지 쓴다. SFP 계열 포트는 광 모듈을 꽂아 [[Optical Fiber|광섬유]]로 수백 m에서 수십 km까지 보내거나, 같은 랙 안에서는 DAC 케이블을 쓴다.
 
 링크가 올라왔다는 것은 물리 링크 수준의 상태이다. 그 위의 VLAN·IP·라우팅·방화벽·TLS·애플리케이션 동작까지 보장하지 않는다. MTU는 인터페이스에서 처리하는 패킷 크기와 관련하고, 경로에는 더 작은 MTU의 구간이 있을 수 있다. jumbo frame을 활용하려면 관련 경로의 지원과 설정이 맞아야 한다. 작은 통신은 되는데 큰 전송이 멈추는 현상은 경로 MTU 탐색과 ICMP 처리 같은 조건으로도 설명될 수 있다.[^pmtu]
 
@@ -75,6 +77,7 @@ NIC 오류를 이해할 때는 단순 속도보다 어느 단계에서 데이터
 
 - [[Networking]] · [[Server]] · [[Physical Server Configuration]]
 - [[CPU]] · [[Memory]] · [[iSCSI]] · [[GPU Farm]]
+- 전송 성능과 매체: [[Bandwidth]] · [[Throughput]] · [[Latency]] · [[Twisted Pair]] · [[Optical Fiber]]
 - 관련 질문: [[네트워크 장비별 처리 계층]] · [[에이전트 포트의 의미]] · [[연결 거부와 시간 초과의 차이]] · [[온프레미스의 EIP 대응 구성]] · [[하이퍼바이저의 물리 자원 분배 원리]]
 
 ## 8. 출처

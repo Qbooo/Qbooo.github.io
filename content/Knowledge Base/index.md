@@ -87,6 +87,7 @@ type: map
 - 파일·디렉터리 관리 구조: [[Filesystem|파일시스템]] · [[Inode|inode]]
 - 경로 연결과 영구 설정: [[Mount|마운트]] · [[Fstab|fstab]]
 - 저장 공간 확인: [[Disk Capacity Check|디스크 용량 확인]]
+- 크기 단위와 압축: [[Data Units|데이터 단위]] · [[Data Compression|데이터 압축]]
 - 부팅 디스크의 연결: [[BIOS and UEFI|BIOS·UEFI]] → [[Bootloader|부트로더]] → 운영체제 파티션
 
 ## 스토리지 기초
@@ -110,6 +111,9 @@ type: map
 - 로컬 전달과 출구: [[ARP]] · [[Default Gateway|기본 게이트웨이]]
 - 논리적 L2 분리: [[VLAN]]
 - 로컬 네트워크: [[NIC]] → [[Switch|스위치]]
+- 물리 전송 매체: [[Twisted Pair|꼬임쌍선]] · [[Optical Fiber|광섬유]] · [[Differential Signaling|차동 신호]] · [[Crosstalk|누화]] · [[Duplex|전이중·반이중]]
+- 전송 성능: [[Bandwidth|대역폭]] · [[Throughput|처리량]] · [[Latency|지연]] · [[Jitter|지터]] · [[Packet Loss|패킷 손실]]
+- TCP 전송 속도: [[TCP Window|TCP 창]] → 창 크기·RTT·BDP
 - 네트워크 간 전달: [[Router|라우터]] → [[IGP]] → [[OSPF]] · [[IS-IS]]
 - 인터넷 연결과 경로 교환: [[Internet Routing|인터넷의 통신 구조]] → [[BGP]] → [[IXP Peering and Transit|IXP·피어링·트랜짓]]
 - 사업자 핵심망: [[Backbone Network|백본 네트워크]]

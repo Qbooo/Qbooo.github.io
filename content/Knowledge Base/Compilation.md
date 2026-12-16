@@ -7,7 +7,7 @@ aliases: [컴파일, 컴파일 과정]
 status: growing
 lang: ko
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-16
 ---
 
 ## 목차
@@ -42,6 +42,7 @@ flowchart LR
 ## 3. 관련 문서와 출처
 
 - [[Program and Process|프로그램과 프로세스]], [[Firmware|펌웨어]], [[CPU]]
+- 관련 질문: [[같은 실행 파일이 Intel과 AMD에서 실행되는 이유]]
 
 [^gcc]: [GNU Compiler Collection — Options Controlling the Kind of Output](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)
 

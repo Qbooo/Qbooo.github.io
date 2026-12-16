@@ -18,6 +18,18 @@ domain: Networking
 - [[SSH]]: TCP 연결 위에서 호스트·사용자를 인증하고 원격 셸·전송·포워딩을 제공하는 프로토콜
 - [[Networking|네트워크]]: 장비·주소·통신 경로와 가상 네트워크의 원리
 - [[NIC]]: 컴퓨터와 네트워크를 연결하는 인터페이스 장치
+- [[Twisted Pair|꼬임쌍선]]: 두 가닥을 꼬아 4쌍으로 만든 Ethernet 구리 케이블의 구조와 사용 쌍
+- [[Optical Fiber|광섬유]]: 빛을 전반사로 가두어 보내는 매체와 광 모듈·DAC·WDM
+- [[Differential Signaling|차동 신호]]: 두 선의 전압 차이로 공통 잡음을 상쇄하는 전송 방식
+- [[Crosstalk|누화]]: 이웃 선로로 신호가 옮겨 붙는 현상과 억제 방법
+- [[Duplex|전이중·반이중]]: 두 방향을 동시에 주고받는 방식과 매체별 구현
+- [[Bandwidth|대역폭]]: 링크의 최대 전송 속도와 전송 시간 계산
+- [[Throughput|처리량]]: 실제 전달된 데이터 양과 병목 구간
+- [[Latency|지연]]: 편도 지연과 RTT, 네 가지 구성 요소, 부하 중 지연
+- [[Jitter|지터]]: 지연 변동의 원인과 지터 버퍼
+- [[Packet Loss|패킷 손실]]: 손실의 원인과 TCP·UDP의 처리 방식
+- [[TCP Window|TCP 창]]: 창 크기·RTT·BDP와 연결 하나의 처리량
+- [[Data Units|데이터 단위]]: bit·Byte와 십진·이진 접두어
 - [[OSI and TCP-IP Models|OSI 7계층과 TCP/IP 4계층]]: 통신 기능을 역할별로 나누는 두 계층 모델과 실제 프로토콜의 대응
 - [[Encapsulation|캡슐화]]: 상위 계층의 데이터를 계층별 헤더로 감싸고 수신 측에서 벗겨 내는 방식
 - [[IP Address and Subnet|IP 주소와 서브넷]]: 32비트 IPv4 주소를 마스크와 CIDR 프리픽스로 나누고 묶으며 경로를 고르는 방식
@@ -36,6 +48,7 @@ domain: Networking
 - [[Load Balancing|로드 밸런싱]]: 여러 Backend를 하나의 서비스 진입점 뒤에 두고 상태와 정책에 따라 요청을 분산하는 방식
 - [[L4 and L7 Load Balancing|L4·L7 로드 밸런싱]]: 연결 정보와 애플리케이션 요청 정보를 이용하는 두 분산 방식의 차이
 - [[Firewall|방화벽]]: 서로 다른 신뢰 영역 사이의 패킷과 연결 상태를 정책으로 허용·차단하는 기능
+- [[pfSense]]: 방화벽·라우팅·VPN을 제공하는 네트워크 소프트웨어
 - [[Security Group]]: 클라우드 가상 인터페이스에 연결하는 논리적 네트워크 허용 정책
 - [[HTTP and HTTPS|HTTP와 HTTPS]]: 웹 요청·응답과 TLS로 보호되는 HTTPS의 접속 구조
 - [[TLS]]: 통신 상대 인증, 임시 키 합의와 양방향 데이터 보호

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="775" viewBox="0 0 1100 775" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="title">TCP 창 크기와 대역폭-지연 곱의 관계</title>
+<desc id="desc">창이 BDP보다 작으면 선로가 비고, 같으면 가득 차며, 크면 남는 데이터가 라우터 버퍼에 쌓여 지연과 손실이 생긴다.</desc>
+<rect width="1100" height="775" rx="20" fill="#f5f7fb"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#172c46">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52657d"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b23a1a"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d7a5a"/></marker></defs>
+<text x="48" y="56" font-size="28" font-weight="700">TCP 창 크기와 대역폭-지연 곱(BDP)의 관계</text>
+<text x="48" y="91" font-size="17" fill="#52657d">보내는 쪽은 ACK를 받기 전까지 창 크기만큼만 보낼 수 있다. 선로를 가득 채우려면 창이 BDP 이상이어야 한다</text>
+<text x="48" y="182" font-size="20" font-weight="700">창 &lt; BDP</text>
+<rect x="160" y="150" width="90" height="60" rx="6" fill="#e6efff" stroke="#52657d" stroke-width="1.5"/>
+<text x="205" y="186" font-size="16" text-anchor="middle">송신 A</text>
+<rect x="270" y="150" width="120" height="60" rx="6" fill="#ffffff" stroke="#c2cfde" stroke-width="1.5"/>
+<text x="330" y="146" font-size="14" text-anchor="middle" fill="#52657d">라우터 버퍼</text>
+<rect x="410" y="158" width="560" height="44" rx="22" fill="#ffffff" stroke="#52657d" stroke-width="1.5"/>
+<rect x="424" y="166" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="469" y="166" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="514" y="166" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="559" y="166" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="604" y="166" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<line x1="410" y1="145" x2="965" y2="145" stroke="#52657d" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="990" y="150" width="80" height="60" rx="6" fill="#e3f4ee" stroke="#52657d" stroke-width="1.5"/>
+<text x="1030" y="186" font-size="16" text-anchor="middle">수신 B</text>
+<line x1="1030" y1="222" x2="205" y2="222" stroke="#1d7a5a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ahg)"/>
+<text x="620" y="240" font-size="14" text-anchor="middle" fill="#1d7a5a">ACK (반대 방향)</text>
+<text x="160" y="268" font-size="16" fill="#b23a1a">선로 일부가 비어 있다. ACK를 기다리는 동안 보내지 못해 대역폭을 다 쓰지 못한다</text>
+<text x="48" y="347" font-size="20" font-weight="700">창 = BDP</text>
+<rect x="160" y="315" width="90" height="60" rx="6" fill="#e6efff" stroke="#52657d" stroke-width="1.5"/>
+<text x="205" y="351" font-size="16" text-anchor="middle">송신 A</text>
+<rect x="270" y="315" width="120" height="60" rx="6" fill="#ffffff" stroke="#c2cfde" stroke-width="1.5"/>
+<text x="330" y="311" font-size="14" text-anchor="middle" fill="#52657d">라우터 버퍼</text>
+<rect x="410" y="323" width="560" height="44" rx="22" fill="#ffffff" stroke="#52657d" stroke-width="1.5"/>
+<rect x="424" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="469" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="514" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="559" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="604" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="649" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="694" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="739" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="784" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="829" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="874" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="919" y="331" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<line x1="410" y1="310" x2="965" y2="310" stroke="#52657d" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="990" y="315" width="80" height="60" rx="6" fill="#e3f4ee" stroke="#52657d" stroke-width="1.5"/>
+<text x="1030" y="351" font-size="16" text-anchor="middle">수신 B</text>
+<line x1="1030" y1="387" x2="205" y2="387" stroke="#1d7a5a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ahg)"/>
+<text x="620" y="405" font-size="14" text-anchor="middle" fill="#1d7a5a">ACK (반대 방향)</text>
+<text x="160" y="433" font-size="16" fill="#1d7a5a">선로가 가득 찬다. 회선 대역폭을 모두 쓴다</text>
+<text x="48" y="512" font-size="20" font-weight="700">창 &gt; BDP</text>
+<rect x="160" y="480" width="90" height="60" rx="6" fill="#e6efff" stroke="#52657d" stroke-width="1.5"/>
+<text x="205" y="516" font-size="16" text-anchor="middle">송신 A</text>
+<rect x="270" y="480" width="120" height="60" rx="6" fill="#fff0dc" stroke="#52657d" stroke-width="1.5"/>
+<text x="330" y="476" font-size="14" text-anchor="middle" fill="#52657d">라우터 버퍼</text>
+<rect x="276" y="494" width="18" height="32" rx="2" fill="#f0a35e" stroke="#52657d" stroke-width="1"/>
+<rect x="298" y="494" width="18" height="32" rx="2" fill="#f0a35e" stroke="#52657d" stroke-width="1"/>
+<rect x="320" y="494" width="18" height="32" rx="2" fill="#f0a35e" stroke="#52657d" stroke-width="1"/>
+<rect x="342" y="494" width="18" height="32" rx="2" fill="#f0a35e" stroke="#52657d" stroke-width="1"/>
+<rect x="364" y="494" width="18" height="32" rx="2" fill="#f0a35e" stroke="#52657d" stroke-width="1"/>
+<rect x="410" y="488" width="560" height="44" rx="22" fill="#ffffff" stroke="#52657d" stroke-width="1.5"/>
+<rect x="424" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="469" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="514" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="559" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="604" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="649" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="694" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="739" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="784" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="829" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="874" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<rect x="919" y="496" width="34" height="28" rx="3" fill="#6f9be0" stroke="#52657d" stroke-width="1"/>
+<line x1="410" y1="475" x2="965" y2="475" stroke="#52657d" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="990" y="480" width="80" height="60" rx="6" fill="#e3f4ee" stroke="#52657d" stroke-width="1.5"/>
+<text x="1030" y="516" font-size="16" text-anchor="middle">수신 B</text>
+<line x1="1030" y1="552" x2="205" y2="552" stroke="#1d7a5a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ahg)"/>
+<text x="620" y="570" font-size="14" text-anchor="middle" fill="#1d7a5a">ACK (반대 방향)</text>
+<text x="160" y="598" font-size="16" fill="#b23a1a">선로는 이미 가득 차 있고, 남는 양은 라우터 버퍼에 쌓인다. 대기 지연이 늘고 버퍼가 차면 손실이 생긴다</text>
+<rect x="48" y="630" width="1004" height="96" rx="14" fill="#ffffff" stroke="#c2cfde" stroke-width="1.5"/>
+<text x="72" y="663" font-size="17" font-weight="700">BDP = 대역폭 × RTT.  예: 1 Gbps × 150 ms = 1.5억 bit ≈ 18.75 MB, 1 Gbps × 1 ms ≈ 125 KB</text>
+<text x="72" y="695" font-size="17" >처리량 상한 ≈ 창 크기 ÷ RTT.  예: 창 4 MB, RTT 150 ms이면 약 213 Mbps</text>
+<text x="48" y="749" font-size="15" fill="#52657d">BOwiki 자체 제작 개념도 · 패킷 수와 버퍼 크기는 개념을 보여 주기 위한 것이며 실제 값이 아니다.</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMDJjMDE1ZS1iNTQ4LTQ5ZjgtYTM0MC1hYjQ1NmFkZGQ4YzkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaL9AP9eRlQ+xND61W1UxkNMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNDM0MzcxNi03NTdhLTQ4MjgtYWY2NS0wNTJiYWU1MDE4ZGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotzr+nCr6pVnnLDV0SoFgzwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggM28KpintfxpWLrNPiTsE0yz03yh21d23s2EDYTejkxCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG+SXLG1q7GKVovGLIY5HksAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIO6i95Lm6tTVX5Nvy9Eth9w5whOAt/EHhUCFpZB+KPvxZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSRBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYwMmMwMTVlLWI1NDgtNDlmOC1hMzQwLWFiNDU2YWRkZDhjOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNmODhhN2NlLTEyYWMtNDA4OS1iODNkLTY1ODQ5N2M3YWMyN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAzbwqmKe1/GlYus0+JOwTTLPTfKHbV3bezYQNhN6OTEKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg1ks74Rq+6KHz/HolIqkzet+goDIP8ZxL/G39yKm6p+miY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg42nuHdvtQ1UOAifXak2H2ZVFX3dxkhjvLQX1flOBgSV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNP6sBCSr5ouTMoEGQM96EwjKuwS/kfEGER2MMP8UDTs1nbWXtC05yfRfhsfVRnhHo7YLCdHCzVWO3pnL94KMwQ=</c2pa:manifest></metadata></svg>

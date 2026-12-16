@@ -25,6 +25,8 @@ domain: Storage
 - [[Mount|마운트]]: 파일시스템을 Linux 디렉터리 트리에 연결
 - [[Fstab|fstab]]: 파일시스템의 영구 마운트 설정
 - [[Disk Capacity Check|디스크 용량 확인]]: `lsblk`·`df`·`du`·inode 사용량 해석
+- [[Data Units|데이터 단위]]: bit·Byte와 십진(GB)·이진(GiB) 접두어
+- [[Data Compression|데이터 압축]]: 무손실·손실 압축과 이미 압축된 데이터의 한계
 - [[VFS]]: 여러 파일시스템을 하나의 파일 인터페이스로 연결하는 커널 계층
 - [[Linux Block Layer]]: 파일시스템과 블록 장치 드라이버 사이의 I/O 계층
 - [[RAID]]: 여러 디스크를 성능·가용성 목적에 맞게 구성하는 방식
