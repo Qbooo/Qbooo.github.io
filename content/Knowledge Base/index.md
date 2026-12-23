@@ -96,6 +96,7 @@ type: map
 
 - 저장 계층: [[Disk|디스크]] → [[Linux Block Layer]] → [[Filesystem|파일시스템]] → [[VFS]]
 - 디스크 구성: [[RAID]]
+- 시점 고정과 데이터 보호: [[Snapshot|스냅샷]] → [[스냅샷과 백업의 차이|백업과의 차이]]
 - 접근 방식: [[Block Storage|블록]] · [[File Storage|파일]] · [[Object Storage|오브젝트]]
 - 원격 블록: [[SAN]] · [[iSCSI]]
 - 원격 파일: [[NAS]] · [[NFS]] · [[SMB]]
